@@ -6,9 +6,12 @@ CENT = Decimal("0.01")
 
 GUTSCHEINE = {
     "WILLKOMMEN10": Decimal("0.10"),
-    "SOMMER15": Decimal("0.15"),
-}
 
+    "SOMMER15": Decimal("0.15"),
+
+    "TREUE5": Decimal("0.05"),
+
+}
 
 def runden(betrag: Decimal) -> Decimal:
     """Rundet kaufmännisch auf ganze Cent."""
