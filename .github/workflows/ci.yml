@@ -1,6 +1,3 @@
-git switch main
-git pull
-git switch -c ci/workflow
 name: CI
 
 on:
